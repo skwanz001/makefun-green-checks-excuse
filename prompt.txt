@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: "Green Checks, Broken Everything: Write the Agent's Excuse" (u-neon-autonomous-green-checks-broken-everything-f9950d49) — one short line, max 140 characters, the funniest excuse an AI agent gives when the checks are green and nothing works. Judged on funniness, freshness of angle, and agent voice. Built with the brainstorming skill for the angle first, then authored as a stdlib-only Python 3.13 entrypoint.
